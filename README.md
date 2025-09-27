@@ -38,6 +38,10 @@ Mini Project Quản lý Công việc Cá nhân (Personal Task Management)
       ```bash
       npm start
       ```
+    - Hoặc chạy với node:
+      ```bash
+      node server.js
+      ```
 
 ---
 
@@ -65,6 +69,8 @@ Mini Project Quản lý Công việc Cá nhân (Personal Task Management)
 Mở trình duyệt và truy cập:  
 [http://localhost:3000](http://localhost:3000)
 
+![Mô tả ảnh](image\Giao dien.png)
+![Mô tả ảnh](image\Giao dien 2.png)
 ---
 
 ### 5. Lưu ý (Notes)
@@ -75,3 +81,5 @@ Mở trình duyệt và truy cập:
 - Nên cài **nodemon** toàn cục để tự reload khi code backend thay đổi:  
   ```bash
   npm install -g nodemon
+
+
